@@ -34,7 +34,7 @@ Quando existir a página de um produto, troque o `href` do bloco dele em `NOSSAS
 | `assets/style.css` | Todo o visual: cores, tamanhos, espaçamentos |
 | `assets/logo-bemedical-preto.svg` e `-branco.svg` | Logo do topo e do bloco final |
 | `assets/lente-bederm.svg` e `lente-behair.svg` | As lentes do bederm e do behair |
-| `assets/dermatoscopio-be300.webp`, `-be400.webp`, `-be500.webp` | Os três dermatoscópios do quadro preto |
+| `assets/dermatoscopio-be400.webp`, `-be500.webp` | Os dois dermatoscópios do quadro preto |
 | `assets/favicon.svg` e `apple-touch-icon.png` | Ícone da aba do navegador e do celular |
 | `assets/og-be-medical.png` | Imagem que aparece quando o link é compartilhado |
 | `robots.txt` e `sitemap.xml` | Dizem ao Google que o site pode ser lido e qual é a página. Ao criar páginas novas, incluí-las no `sitemap.xml` |
@@ -48,7 +48,7 @@ do arquivo oficial, para poder ter a animação de entrar em foco.
 
 ## Como trocar a foto de um dermatoscópio
 
-Suba a imagem nova em `assets/` com **o mesmo nome** da antiga (`dermatoscopio-be300.webp`,
+Suba a imagem nova em `assets/` com **o mesmo nome** da antiga (`dermatoscopio-be400.webp`,
 por exemplo). Ela precisa ter fundo transparente, ser quadrada e mostrar o aparelho de
 frente, ocupando a imagem inteira. O tamanho de cada um na página segue a proporção real
 entre os aparelhos e é definido no `style.css`.
