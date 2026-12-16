@@ -303,7 +303,7 @@ h1{font-size:clamp(42px,7.2vw,104px);line-height:.98}
 }
 .dermatoscopios p{color:#aeaeb2}
 /* Os aparelhos vistos de frente, como na caixa, na proporção real entre eles
-   (diâmetros: be300 43 mm, be400 58,5 mm, be500 61,5 mm). Ficam apoiados na mesma
+   (diâmetros: be400 58,5 mm, be500 61,5 mm). Ficam apoiados na mesma
    linha de base, com o mesmo espaço entre um e outro. O brilho suave em volta só
    separa o aro preto do fundo preto. */
 .aparelhos{
@@ -313,8 +313,7 @@ h1{font-size:clamp(42px,7.2vw,104px);line-height:.98}
   margin:clamp(8px,1.5vw,20px) 0;
 }
 .aparelhos li{width:var(--d)}
-.aparelhos li:nth-child(1){width:calc(var(--d)*.70)}
-.aparelhos li:nth-child(2){width:calc(var(--d)*.95)}
+.aparelhos li:nth-child(1){width:calc(var(--d)*.95)}
 .aparelhos li{position:relative}
 .aparelhos li::before{
   content:"";position:absolute;top:0;left:0;width:100%;aspect-ratio:1;
